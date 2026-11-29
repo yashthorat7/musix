@@ -112,7 +112,7 @@ npm run build:setup
 ```
 
 This builds the frontend, compiles the NSIS installer, and packages a portable zip in `installer/`:
-- `installer/musix_0.1.0_x64-setup.exe`
+- `installer/musix_1.0.0_x64-setup.exe`
 - `installer/musix-portable.zip`
 
 ### Option B: Using npm
@@ -124,7 +124,7 @@ npm run build:installer
 The completed installer will be output to:
 
 ```
-src-tauri/target/release/bundle/nsis/musix_0.1.0_x64-setup.exe
+src-tauri/target/release/bundle/nsis/musix_1.0.0_x64-setup.exe
 ```
 
 ---

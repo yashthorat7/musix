@@ -2,6 +2,7 @@ node_modules
 dist
 dist-ssr
 installer/
+RELEASE_NOTES.md
 
 src-tauri/target/
 src-tauri/gen/schemas/

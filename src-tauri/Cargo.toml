@@ -1,6 +1,6 @@
 [package]
 name = "musix"
-version = "0.1.0"
+version = "1.0.0"
 description = "A sleek vinyl-inspired desktop audio player"
 authors = ["Yash Thorat"]
 edition = "2021"
